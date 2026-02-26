@@ -1,0 +1,34 @@
+<mat-sidenav-container class="sidenav-container">
+  <mat-sidenav mode="side" opened class="sidenav">
+    <mat-toolbar color="primary">RestaurantOS</mat-toolbar>
+    <mat-nav-list>
+      <a mat-list-item routerLink="/admin/dashboard" routerLinkActive="bg-blue-100">
+        <mat-icon matListItemIcon>dashboard</mat-icon>
+        <span matListItemTitle>Dashboard</span>
+      </a>
+      <a mat-list-item routerLink="/admin/menu" routerLinkActive="bg-blue-100">
+        <mat-icon matListItemIcon>restaurant_menu</mat-icon>
+        <span matListItemTitle>Menú</span>
+      </a>
+      <a mat-list-item routerLink="/admin/mesas" routerLinkActive="bg-blue-100">
+        <mat-icon matListItemIcon>table_restaurant</mat-icon>
+        <span matListItemTitle>Mesas</span>
+      </a>
+      <a mat-list-item routerLink="/admin/pedidos" routerLinkActive="bg-blue-100">
+        <mat-icon matListItemIcon>history</mat-icon>
+        <span matListItemTitle>Historial</span>
+      </a>
+    </mat-nav-list>
+  </mat-sidenav>
+  <mat-sidenav-content>
+    <mat-toolbar color="white" class="flex justify-between border-b">
+      <span>Panel de Administración</span>
+      <button mat-icon-button (click)="logout()">
+        <mat-icon>logout</mat-icon>
+      </button>
+    </mat-toolbar>
+    <div class="p-6">
+      <router-outlet></router-outlet>
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>

@@ -1,0 +1,48 @@
+
+> restaurant-os@0.0.0 start
+> ng serve
+
+Component HMR has been enabled, see https://angular.dev/hmr for more info.
+❯ Building...
+✔ Building...
+Initial chunk files | Names                       |  Raw size
+polyfills.js        | polyfills                   |  89.77 kB |
+main.js             | main                        |  62.68 kB |
+styles.css          | styles                      |  23.72 kB |
+chunk-RNIPSHY5.js   | -                           |   2.19 kB |
+chunk-CZJLB7T5.js   | -                           |   1.08 kB |
+chunk-WJDTTTP7.js   | -                           | 219 bytes |
+
+                    | Initial total               | 179.66 kB
+
+Lazy chunk files    | Names                       |  Raw size
+chunk-7DVOY6C2.js   | cocina-component            |  22.19 kB |
+chunk-JEWKMXYA.js   | menu-component              |  15.74 kB |
+chunk-KDIRPTYW.js   | pedidos-historial-component |  14.98 kB |
+chunk-D4F6J2IN.js   | seguimiento-component       |  12.53 kB |
+chunk-KB7ETDON.js   | menu-editor-component       |  12.32 kB |
+chunk-Z2PA6D45.js   | carrito-component           |  12.01 kB |
+chunk-3LKPIXCL.js   | mesas-component             |   9.71 kB |
+chunk-JZDYWXZI.js   | dashboard-component         |   9.13 kB |
+chunk-BFABMCHN.js   | login-component             |   8.04 kB |
+chunk-AXVVD4KV.js   | -                           |   3.55 kB |
+chunk-O2HAFZU4.js   | -                           |   1.46 kB |
+chunk-MMG42BFN.js   | -                           |   1.44 kB |
+chunk-SZ7LBAT2.js   | -                           |   1.37 kB |
+chunk-6AXTN6HS.js   | admin-routes                | 815 bytes |
+chunk-MV4TCAW5.js   | -                           | 794 bytes |
+...and 2 more lazy chunks files. Use "--verbose" to show all the files.
+
+Application bundle generation complete. [5.879 seconds]
+
+Watch mode enabled. Watching for file changes...
+NOTE: Raw file sizes do not reflect development server per-request transformations.
+  ➜  Local:   http://localhost:4200/
+❯ Changes detected. Rebuilding...
+✔ Changes detected. Rebuilding...
+Initial chunk files | Names | Raw size
+main.js             | main  | 17.74 kB |
+
+Application bundle generation complete. [1.041 seconds]
+
+Component update sent to client(s).
